@@ -2906,7 +2906,7 @@ __metadata:
     oxlint: "npm:^1.95.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
-    react-router: "npm:^8.5.3"
+    react-router: "npm:^8.5.5"
     replace-env: "npm:^1.0.4"
     typescript: "npm:^7.0.2"
     vite: "npm:^8.4.0"
@@ -5733,9 +5733,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-router@npm:^8.5.3":
-  version: 8.5.3
-  resolution: "react-router@npm:8.5.3"
+"react-router@npm:^8.5.5":
+  version: 8.5.5
+  resolution: "react-router@npm:8.5.5"
   dependencies:
     "@remix-run/route-pattern": "npm:^0.22.1"
     cookie-es: "npm:^3.1.1"
@@ -5751,7 +5751,7 @@ __metadata:
       optional: true
     react-dom:
       optional: true
-  checksum: 10/324e3ff2ded5e88f688517a688069850452df1535dce01b4bf3d1461cdbd7553cbde31d642878f73a5c4c7f5284d3023eabff9f82c65e33ffb2fdbb6adf348ed
+  checksum: 10/1ad711d2da4c80676fb066063c271f09c451f020be52d7318d9057af331faa43a6d9181a7fa5af1f727ac3b6d11ccca9918e1449f29b312e3e771804faa216f7
   languageName: node
   linkType: hard
 

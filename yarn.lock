@@ -1455,10 +1455,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource/exo@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource/exo@npm:5.3.0"
-  checksum: 10/1bf24cfa0909db1ee259517ccbcf95981051a0834dfe32183a0a637ad668a86ba1b4decdf6685dd2ad206f625b834942f776de8a76968d68b75328c4cf9bea19
+"@fontsource/exo@npm:^6.0.1":
+  version: 6.0.1
+  resolution: "@fontsource/exo@npm:6.0.1"
+  checksum: 10/f33e36ee72e503d4adb8c8f0f01b61f5df7fda5038384f67491ed7c498c7c3c1a63ac7d8fc6e86b28253b889a467033f8c5a12a38479933833d1affad651ab62
   languageName: node
   linkType: hard
 
@@ -2891,7 +2891,7 @@ __metadata:
   resolution: "HandballCH-widget@workspace:."
   dependencies:
     "@cloudflare/workers-types": "npm:^5.20261128.1"
-    "@fontsource/exo": "npm:^5.3.0"
+    "@fontsource/exo": "npm:^6.0.1"
     "@testing-library/dom": "npm:^10.4.2"
     "@testing-library/jest-dom": "npm:^7.0.1"
     "@testing-library/react": "npm:^16.3.3"
